@@ -3,6 +3,9 @@
 ## Public Chatbot URL
 https://cloud.flowiseai.com/chatbot/8edb4035-fa5e-4f9d-9e7d-6183fbe54beb
 
+## GitHub Repo URL
+https://github.com/SurajV77/Scm_bot.git
+
 ## Tech Stack
 - **Platform**: Flowise Cloud
 - **LLM**: groq
